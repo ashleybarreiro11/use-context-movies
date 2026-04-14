@@ -1,0 +1,36 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@theme {
+  --color-bg-primary:    #0b0d13;
+  --color-bg-card:       rgba(255,255,255,0.03);
+  --color-bg-card-hover: rgba(255,255,255,0.06);
+  --color-bg-elevated:   rgba(255,255,255,0.05);
+  --color-text-primary:  #f0f0f3;
+  --color-text-secondary:#8b8d98;
+  --color-text-muted:    #55575e;
+  --color-accent:        #7c6aef;
+  --color-accent-soft:   rgba(124,106,239,0.12);
+  --color-fav:           #ef6a8e;
+  --color-fav-soft:      rgba(239,106,142,0.12);
+  --color-later:         #6aadef;
+  --color-later-soft:    rgba(106,173,239,0.12);
+  --color-remove:        #ef6a6a;
+  --color-border:        rgba(255,255,255,0.06);
+  --color-border-hover:  rgba(255,255,255,0.12);
+  --font-family-sans: 'Inter', system-ui, sans-serif;
+}
+
+@layer base {
+  ul { list-style: none; }
+  button { border: none; background: none; cursor: pointer; font: inherit; color: inherit; }
+  h1, h2, h3 { font-weight: 600; letter-spacing: -0.02em; }
+
+  body {
+    min-height: 100vh;
+    background: var(--color-bg-primary);
+    font-size: 15px;
+    color: var(--color-text-primary);
+    -webkit-font-smoothing: antialiased;
+  }
+}

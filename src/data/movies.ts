@@ -1,0 +1,68 @@
+import type { Movie } from "../types/movie";
+
+export const MOVIES: Movie[] = [
+  {
+    id: 1,
+    title: "Interstellar",
+    genre: "Sci-Fi",
+    year: 2014,
+    emoji: "🚀",
+    genreColor: "bg-blue",
+  },
+  {
+    id: 2,
+    title: "El Padrino",
+    genre: "Drama",
+    year: 1972,
+    emoji: "🎩",
+    genreColor: "bg-pink",
+  },
+  {
+    id: 3,
+    title: "Parasite",
+    genre: "Thriller",
+    year: 2019,
+    emoji: "🏠",
+    genreColor: "bg-red",
+  },
+  {
+    id: 4,
+    title: "Coco",
+    genre: "Animación",
+    year: 2017,
+    emoji: "💀",
+    genreColor: "bg-amber",
+  },
+  {
+    id: 5,
+    title: "El Señor de los Anillos",
+    genre: "Fantasía",
+    year: 2001,
+    emoji: "💍",
+    genreColor: "bg-green",
+  },
+  {
+    id: 6,
+    title: "Pulp Fiction",
+    genre: "Crimen",
+    year: 1994,
+    emoji: "💼",
+    genreColor: "bg-purple",
+  },
+  {
+    id: 7,
+    title: "La La Land",
+    genre: "Musical",
+    year: 2016,
+    emoji: "🌟",
+    genreColor: "bg-amber",
+  },
+  {
+    id: 8,
+    title: "Inception",
+    genre: "Sci-Fi",
+    year: 2010,
+    emoji: "🌀",
+    genreColor: "bg-blue",
+  },
+];
